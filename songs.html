@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="ko"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#FAF6F0" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#170B0F" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: dark)"><meta name="color-scheme" content="only light">
 <title>&#xc2dd;&#xc21c;&#xbcc4; &#xb178;&#xb798; &#xcd94;&#xcc9c; &#xb7; &#xc774;&#xbca4;&#xd2b8;&#xd558;&#xb294; &#xb140;&#xc11d;&#xb4e4;</title>
 <meta name="description" content="&#xc2e0;&#xb791; &#xc785;&#xc7a5;, &#xc2e0;&#xbd80; &#xc785;&#xc7a5;, &#xd589;&#xc9c4;, &#xc2dd;&#xc804;&#xb7;&#xc2dd;&#xc911;&#xc5d0; &#xb9ce;&#xc774; &#xc4f0;&#xb294; &#xb178;&#xb798; 154&#xace1;&#xacfc; &#xd558;&#xc774;&#xb77c;&#xc774;&#xd2b8; &#xad6c;&#xac04;.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -384,29 +384,19 @@ dialog.pv:focus{outline:none}
 }
 @media (prefers-reduced-motion: reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 
-/* \002500\002500\002500\002500\002500 v3 \00b178\00c640\00b974 \00c640\00c778 \00d14c\00b9c8 (theme.py) \002500\002500\002500\002500\002500 */
-:root{
-  --bg:#FAF6F0; --bg-2:#F2EAE0; --card:#FFFDFA; --fg:#2A1218; --muted:#75645F;
-  --line:#E7DBCD; --line-2:#D6C5B1; --accent:#8E2F45; --accent-soft:#F4E4E3; --on-accent:#FFFDFA;
-  --wine:#3A1520; --ivory:#F3ECE4; --champagne:#C9AA7C; --gold:#B08C5A; --gold-ink:#86673A; --btn:#3A1520; --on-btn:#F7F0E8;
-  --shadow:0 1px 2px rgba(58,21,32,.05),0 14px 34px -18px rgba(58,21,32,.28);
+/* \002500\002500\002500\002500\002500 v3 \00b178\00c640\00b974 \00c640\00c778 \00d14c\00b9c8 (theme.py) \002500\002500\002500\002500\002500
+   2026-12-07 \00c0ac\00c6a9\00c790 \00c694\00ccad: \00d770 \00bc14\00d0d5, \00c640\00c778\00c0c9\00c740 \00bc84\00d2bc\0000b7\00c791\00c740 \00d3ec\00c778\00d2b8\00c5d0\00b9cc. \00b2e4\00d06c \00baa8\00b4dc\00b294 \00c4f0\00c9c0 \00c54a\00b294\00b2e4.
+   \00be4c\00b354(build.py\0000b7build_plan.py)\00c5d0 \00b0a8\00c544 \00c788\00b294 \00b2e4\00d06c \00baa8\00b4dc \00bcc0\00c218\00b294 \00c544\00b798 \00c120\00d0dd\00c790\00ac00 \00b36e\00c5b4\00c4f4\00b2e4
+   (:root:not([data-theme="light"]) \00c740 \00be4c\00b354\00c758 \00b2e4\00d06c \00be14\00b85d\00acfc \00c6b0\00c120\00c21c\00c704\00ac00 \00ac19\00ace0 \00b354 \00b4a4\00c5d0 \00c788\00c5b4\00c11c \00c774\00ae34\00b2e4).
+   \00c774\00c804 \00c640\00c778 \00bc14\00d0d5\0000b7\00b2e4\00d06c \00baa8\00b4dc \00d310: legacy/theme_v3_wine_before_white.py */
+:root,:root:not([data-theme="light"]),:root[data-theme="dark"]{
+  --bg:#FFFFFF; --bg-2:#F7F3EF; --card:#FFFFFF; --fg:#2A1218; --muted:#75645F;
+  --line:#ECE3D8; --line-2:#DCCDBC; --accent:#8E2F45; --accent-soft:#F6E9E8; --on-accent:#FFFFFF;
+  --wine:#3A1520; --ivory:#F3ECE4; --champagne:#C9AA7C; --gold:#B08C5A; --gold-ink:#86673A; --btn:#3A1520; --on-btn:#FFFFFF;
+  --shadow:0 1px 2px rgba(58,21,32,.04),0 14px 34px -18px rgba(58,21,32,.18);
   --serif:"Nanum Myeongjo","Noto Serif KR","AppleMyungjo","Batang",serif;
   --latin:"Cormorant Garamond","Nanum Myeongjo","Noto Serif KR",serif;
-  --mono:var(--sans); --r:4px;
-}
-@media (prefers-color-scheme: dark){
-  :root:not([data-theme="light"]){
-    --bg:#170B0F; --bg-2:#23131A; --card:#1E0F15; --fg:#F3ECE4; --muted:#B9A79E;
-    --line:#35202A; --line-2:#4C3039; --accent:#E3A0AE; --accent-soft:#3A1822; --on-accent:#1E0D13;
-    --gold:#C9AA7C; --gold-ink:#C9AA7C; --btn:#F3ECE4; --on-btn:#3A1520;
-    --shadow:0 1px 2px rgba(0,0,0,.4),0 14px 36px -16px rgba(0,0,0,.8); color-scheme:dark;
-  }
-}
-:root[data-theme="dark"]{
-  --bg:#170B0F; --bg-2:#23131A; --card:#1E0F15; --fg:#F3ECE4; --muted:#B9A79E;
-  --line:#35202A; --line-2:#4C3039; --accent:#E3A0AE; --accent-soft:#3A1822; --on-accent:#1E0D13;
-  --gold:#C9AA7C; --gold-ink:#C9AA7C; --btn:#F3ECE4; --on-btn:#3A1520;
-  --shadow:0 1px 2px rgba(0,0,0,.4),0 14px 36px -16px rgba(0,0,0,.8); color-scheme:dark;
+  --mono:var(--sans); --r:4px; color-scheme:only light;
 }
 ::selection{background:var(--champagne);color:var(--wine)}
 
@@ -470,15 +460,20 @@ dialog.pv{border-radius:6px}
 .quote{padding:8px 0 8px 24px;border-left:1px solid var(--gold);border-radius:0;background:none}
 .quote q{font-weight:700;letter-spacing:-.02em;line-height:1.6;text-wrap:balance}
 
-/* \00b9c8\00c9c0\00b9c9 \00bb38\00c758 \00ce78: \00b9ac\00d50c\00b81b \00d45c\00c9c0\00cc98\00b7fc \00c640\00c778 \00bc14\00d0d5\00c5d0 \00ae08\00c0c9 \00d14c\00b450\00b9ac */
-.cta{border-radius:4px;background:var(--wine);color:var(--ivory)}
-.cta::before{inset:10px;opacity:1;background:none;border:1px solid color-mix(in srgb,var(--champagne) 55%,transparent);-webkit-mask-image:none;mask-image:none}
-.cta p{color:color-mix(in srgb,var(--ivory) 76%,transparent)}
-.cta .handle{font-family:var(--sans);color:var(--ivory);text-decoration-color:var(--champagne)}
-.cta .btn-primary{background:var(--ivory);color:var(--wine)}
-.cta .btn-primary:hover{background:#FFFDFA}
-.cta .btn-outline{background:transparent;color:var(--ivory);border-color:color-mix(in srgb,var(--champagne) 70%,transparent)}
-.cta .btn-outline:hover{background:color-mix(in srgb,var(--ivory) 8%,transparent);border-color:var(--champagne)}
+/* \00b9c8\00c9c0\00b9c9 \00bb38\00c758 \00ce78: \00c605\00c740 \00bc14\00d0d5\00c5d0 \00ae08\00c0c9 \00ac00\00b294 \00d14c\00b450\00b9ac, \00c640\00c778\00c0c9\00c740 \00c81c\00baa9\00acfc \00bc84\00d2bc\00c5d0\00b9cc */
+.cta{border-radius:4px;background:var(--bg-2);color:var(--fg)}
+.cta::before{inset:10px;opacity:1;background:none;border:1px solid color-mix(in srgb,var(--gold) 55%,transparent);-webkit-mask-image:none;mask-image:none}
+.cta h2{color:var(--wine)}
+.cta p{color:var(--muted)}
+.cta .handle{font-family:var(--sans);color:var(--fg);text-decoration-color:var(--gold)}
+.cta .btn-primary{background:var(--btn);color:var(--on-btn)}
+.cta .btn-primary:hover{background:color-mix(in srgb,var(--btn) 86%,var(--champagne))}
+.cta .btn-outline{background:var(--card);color:var(--fg);border-color:var(--line-2)}
+.cta .btn-outline:hover{background:var(--card);border-color:var(--gold)}
+
+/* \00b178\00b798 \00c548\00b0b4 \00c0c1\00c790\0000b7\00c778\00ae30\00ace1 \00c904: \00bd84\00d64d \00bc14\00d0d5\00c744 \00be7c\00ace0 \00d770 \00bc14\00d0d5, \00c640\00c778\00c0c9\00c740 \00bc30\00c9c0\00c640 ! \00c544\00c774\00cf58\00c5d0\00b9cc */
+.notice,#songs .notice{background:var(--bg-2)}
+.sg.hot{background:none}
 </style>
 <link rel="canonical" href="https://eventpeoples.github.io/songs.html"><meta property="og:type" content="website"><meta property="og:url" content="https://eventpeoples.github.io/songs.html"><meta property="og:title" content="&#xc2dd;&#xc21c;&#xbcc4; &#xb178;&#xb798; &#xcd94;&#xcc9c; &#xb7; &#xc774;&#xbca4;&#xd2b8;&#xd558;&#xb294; &#xb140;&#xc11d;&#xb4e4;"><meta property="og:description" content="&#xc2e0;&#xb791; &#xc785;&#xc7a5;, &#xc2e0;&#xbd80; &#xc785;&#xc7a5;, &#xd589;&#xc9c4;, &#xc2dd;&#xc804;&#xb7;&#xc2dd;&#xc911;&#xc5d0; &#xb9ce;&#xc774; &#xc4f0;&#xb294; &#xb178;&#xb798; 154&#xace1;&#xacfc; &#xd558;&#xc774;&#xb77c;&#xc774;&#xd2b8; &#xad6c;&#xac04;."><meta property="og:image" content="https://eventpeoples.github.io/og.jpg"><meta name="twitter:card" content="summary_large_image"></head><body>
 <header class="site"><div class="wrap">
